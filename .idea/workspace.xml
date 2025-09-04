@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="81482bb5-c35f-44e8-a0d8-8b36a592aff9" name="Changes" comment="from binary to hex and from binary to octal DONE">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="81482bb5-c35f-44e8-a0d8-8b36a592aff9" name="Changes" comment="Added from hex to bin and from oct to bin. Done">
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -69,12 +68,21 @@
       <option name="project" value="LOCAL" />
       <updated>1757015059205</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Added from hex to bin and from oct to bin. Done">
+      <option name="closed" value="true" />
+      <created>1757016839200</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1757016839200</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit" />
     <MESSAGE value="from binary to hex and from binary to octal DONE" />
-    <option name="LAST_COMMIT_MESSAGE" value="from binary to hex and from binary to octal DONE" />
+    <MESSAGE value="Added from hex to bin and from oct to bin. Done" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added from hex to bin and from oct to bin. Done" />
   </component>
 </project>

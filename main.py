@@ -72,8 +72,10 @@ if is_binary(binary_number):
 
         if number_system == 8 and is_octal(entered_number):
             print(oct_to_bin(entered_number))
-        elif numeral_system == 16 and is_hex(entered_number):
+        elif number_system == 16 and is_hex(entered_number):
             print(hex_to_bin(entered_number))
+        else:
+            print("Ви обрали неправильну систему числення!")
     else:
-        print()
+        print("Дякуємо за використання програми!")
 
